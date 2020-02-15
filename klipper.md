@@ -1,1 +1,33 @@
-delta calibration
+# delta calibration
+
+[source](https://github.com/KevinOConnor/klipper/blob/master/docs/Delta_Calibrate.md)
+
+First home 
+```
+G28
+```
+
+Start manual calibration
+```
+DELTA_CALIBRATE METHOD=manual
+```
+
+The printer now calibrates severeal points. Per point do the papertest. Move the head down until the paper is touched. If too much, then slightly move up again. Move up and down:
+```
+TESTZ Z=-1
+TESTZ Z=-.1
+``` 
+To bisect the last 2 values use either
+```
+TEST Z=+
+TEST Z=-
+```
+
+Per point `accept` when ready.
+
+When done 
+```
+SAVE_CONFIG
+```
+
+

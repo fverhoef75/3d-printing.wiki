@@ -19,8 +19,8 @@ TESTZ Z=-.1
 ``` 
 To bisect the last 2 values use either
 ```
-TEST Z=+
-TEST Z=-
+TESTZ Z=+
+TESTZ Z=-
 ```
 
 Per point `accept` when ready.

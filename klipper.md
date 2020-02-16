@@ -30,4 +30,15 @@ When done
 SAVE_CONFIG
 ```
 
+# PID calibration
+
+Pick temperatures according the material you're using
+```
+PID_CALIBRATE HEATER=extruder TARGET=190
+```
+
+```
+PID_CALIBRATE HEATER=heater_bed TARGET=60
+```
+
 

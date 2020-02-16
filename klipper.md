@@ -42,3 +42,6 @@ PID_CALIBRATE HEATER=heater_bed TARGET=60
 ```
 
 
+# TODO
+Further tuning: https://github.com/KevinOConnor/klipper/blob/master/docs/Overview.md
+

@@ -36,9 +36,16 @@ Pick temperatures according the material you're using
 ```
 PID_CALIBRATE HEATER=extruder TARGET=190
 ```
-
+Followed by 
+```
+SAVE_CONFIG
+```
 ```
 PID_CALIBRATE HEATER=heater_bed TARGET=60
+```
+Followed by 
+```
+SAVE_CONFIG
 ```
 
 

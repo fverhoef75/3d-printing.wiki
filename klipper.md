@@ -6,6 +6,11 @@ First home
 ```
 G28
 ```
+Automatic
+```
+DELTA_CALIBRATE
+BED_MESH_CALIBRATE
+```
 
 Start manual calibration
 ```
